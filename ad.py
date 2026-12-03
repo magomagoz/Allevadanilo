@@ -306,10 +306,10 @@ DEFAULT_DITTA = {
     "titolare": "Alleva Danilo",
     "indirizzo": "Via di Torre Spaccata 149 A",
     "cap_citta": "00169 - Roma",
-    "piva": "10416520582",
-    "cf": "PRSLGU72C11H501T",
+    "piva": "10416510583",
+    "cf": "",
     "regime": "Regime Ordinario / Semplificato (con IVA)",
-    "iban": "IT83Q0760103200001053005003",
+    "iban": "IT31G0347501605CC0012836071",
     "pec": "",
     "telefono": "tel 06/263011 cell 3924532719 - 388/9339564",
     "logo_b64": ""
