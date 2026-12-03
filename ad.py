@@ -303,7 +303,7 @@ def mostra_logo_azienda_widget(ditta_data, width=120):
 # --- NORMALIZZAZIONE DATABASE STORICO ---
 DEFAULT_DITTA = {
     "denominazione": "BLINDA 2000",
-    "titolare": "Persi Luigi",
+    "titolare": "Alleva Danilo",
     "indirizzo": "Via di Torre Spaccata 149 A",
     "cap_citta": "00169 - Roma",
     "piva": "10416520582",
